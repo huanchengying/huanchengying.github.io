@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Dr. Chengying Huan is a tenure-track Assistant Professor in the School of Computer Science at Nanjing University. He won two second runner ups in ACM-ICPC Asian regional contest and was an ACM-ICPC world finalist. His research focuses on Big Data computing systems, distributed AI training and inference systems, and intelligent data management systems. He has established a strong publication record in prestigious venues, including top-tier conferences and leading journals such as SIGMOD, EuroSys, SC, ASPLOS, HPDC, ICDE, IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS), and ACM Transactions on Architecture and Code Optimization (ACM TACO). 
+Dr. Chengying Huan is a tenure-track Assistant Professor in the School of Computer Science at Nanjing University. He won two second runner ups in ACM-ICPC Asian regional contest and was an ACM-ICPC world finalist. His research focuses on Big Data computing systems, distributed AI training and inference systems, and intelligent data management systems. He has established a strong publication record in prestigious venues, including top-tier conferences and leading journals such as SIGMOD, HPCA, ATC, EuroSys, SC, ASPLOS, HPDC, ICDE, IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS), and ACM Transactions on Architecture and Code Optimization (ACM TACO). 
 
 
 
@@ -30,6 +30,19 @@ My research interests include:
 * [Big Data computing systems (Graph processing, ANNS, Matrix completion, etc)](#40)
 * [Distributed AI training and inference systems (LLM training, LLM inference, etc)](#40)
 * [Intelligent Data Management (Context cache, External memory algorithms, Near-Memory computing, etc)](#40)
+
+
+Service
+======
+Program Committee:
+* IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027)
+* 54th Annual International Symposium on Computer Architecture (ISCA 2027)
+* International Conference on Very Large Data Bases (VLDB 2027)
+* The Twentieth International Conference on Web Search and Data Mining (WSDM 2027)
+
+Journal Reviewing:
+* ACM TOCS, ACM TACO, IEEE TPDS, IEEE TC, ACM CSUR
+
 
 
 Recent Publications (* Corresponding Author)
