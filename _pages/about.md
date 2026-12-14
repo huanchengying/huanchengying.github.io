@@ -49,7 +49,7 @@ Recent Publications (# Corresponding Author)
 ======
 1. Qing Wang, Fan Yang, Hao Guo, Zhuohui Duan, Youmin Chen, Xiaojian Liao, Yuhao Zhang, Zhihang Tang, **Chengying Huan**, Guihai Chen, Chen Tian. Pace: Eliminating Coherence Churn in Partially-Coherent Shared CXL Memory. The 25th USENIX Conference on File and Storage Technologies **(FAST 2027, CCF-A)**.
 
-1. Zhengqi Cui, Zhuoying Liang, Chi Wang, Chang Yu, Zhaochen Zhang, Haifeng Sun, **Chengying Huan**, Qingkai Meng. PreCC: Revisiting Congestion Control for In-Network Aggregation. USENIX Symposium on Networked Systems Design and Implementation **(NSDI, CCF-A)**.
+1. Zhengqi Cui, Zhuoying Liang, Chi Wang, Chang Yu, Zhaochen Zhang, Haifeng Sun, **Chengying Huan**, Qingkai Meng. PreCC: Revisiting Congestion Control for In-Network Aggregation. USENIX Symposium on Networked Systems Design and Implementation **(NSDI 2027, CCF-A)**.
 
 1. Li Wang, Yi Su, Xiabao Wu, Chiran You, Yongchao Liu, Zhan Qiu, Juelu Zhang, Jiajun Zheng, Fangxin Liu, Jie Zhang, Chen Tian, **Chengying Huan#**. Twig: Parallel and Memory-Efficient Tree Speculative Decoding for Hybrid-Attention LLMs. The 33rd IEEE International Symposium on High-Performance Computer Architecture **(HPCA 2027, CCF-A)**.
 1. Hang Shen, Qing Wang, **Chengying Huan**, Zhibin Wang, Qiang Wang, Rong Gu, Wanchun Dou, Guihai Chen, Chen Tian. Hardware/Software Co-Design for Efficient RPCs over Non-Cache-Coherent Shared CXL Memory. The 33rd IEEE International Symposium on High-Performance Computer Architecture **(HPCA 2027, CCF-A)**.
