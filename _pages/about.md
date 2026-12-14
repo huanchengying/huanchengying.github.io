@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Dr. Chengying Huan is a tenure-track Assistant Professor in the School of Computer Science at Nanjing University. He won two second runner ups in ACM-ICPC Asian regional contest and was an ACM-ICPC world finalist. His research focuses on Big Data computing systems, distributed AI training and inference systems, and intelligent data management systems. He has established a strong publication record in prestigious venues, including top-tier conferences and leading journals such as SIGMOD, HPCA, ATC, EuroSys, SC, ASPLOS, HPDC, ICDE, IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS), and ACM Transactions on Architecture and Code Optimization (ACM TACO). 
+Dr. Chengying Huan is a tenure-track Assistant Professor in the School of Computer Science at Nanjing University. He won two second runner ups in ACM-ICPC Asian regional contest and was an ACM-ICPC world finalist. His research focuses on Big Data computing systems, distributed AI training and inference systems, and intelligent data management systems. He has established a strong publication record in prestigious venues, including top-tier conferences and leading journals such as SIGMOD, HPCA, FAST, NSDI, ATC, EuroSys, SC, ASPLOS, HPDC, ICDE, IEEE Transactions on Parallel and Distributed Systems (IEEE TPDS), and ACM Transactions on Architecture and Code Optimization (ACM TACO). 
 
 
 
